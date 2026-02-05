@@ -1,8 +1,34 @@
-# Pomodoro CLI
+# Pomodoro Timer
 
-A simple terminal pomodoro timer written in Python.
+This repo now provides two versions:
 
-## Usage
+- **CLI version**: `pomodoro.py`
+- **GUI version (recommended)**: `pomodoro_gui.py` (Tkinter desktop app)
+
+## 1) GUI version (desktop app)
+
+### Run
+
+```bash
+python3 pomodoro_gui.py
+```
+
+On Windows, use:
+
+```bat
+python pomodoro_gui.py
+```
+
+### Features
+
+- Set focus minutes, break minutes, and cycles
+- Start / Pause / Reset buttons
+- Countdown display in `MM:SS`
+- Bell + completion popup when finished
+
+## 2) CLI version
+
+### Run with defaults
 
 ```bash
 python3 pomodoro.py
